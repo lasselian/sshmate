@@ -5,8 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "sshmate"
 version = "0.1.1"
-requires-python = ">=3.8"
-dependencies = ["textual>=0.40.0", "pyfiglet"]
+requires-python = ">=3.9"
+dependencies = ["textual>=0.40.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
 
 [project.scripts]
 sshmate = "sshmate.app:main"

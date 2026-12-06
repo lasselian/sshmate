@@ -20,11 +20,13 @@ Just type `sshmate` anywhere in your terminal.
 - `Enter` to connect
 - `e` to edit a connection
 - `d` to delete a connection
+- `Shift+Up` / `Shift+Down` (or `K` / `J`) to reorder connections
+- `Esc` to cancel a dialog
 - `q` to quit
 
-Your connections are saved in `~/.config/sshmate/connections.json` 
+Your connections are saved in `$XDG_CONFIG_HOME/sshmate/connections.json` (defaults to `~/.config/sshmate/connections.json`).
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.9+
 - An SSH client
